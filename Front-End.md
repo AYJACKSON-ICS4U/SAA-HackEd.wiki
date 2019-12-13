@@ -6,7 +6,9 @@
 **HTML**
 * Hypertext Markup Language is the core of a website, providing the overall design and functionality.
 * The updated version includes more tools aimed at web application developers as well as adjustments made to improve interoperability.
-* The other important technologies that a frontend developer must be familiar with include Bootstrap _**(more stacks?).**_
+
+* The other important technologies that a frontend developer must be familiar with include Bootstrap
+
 * These ensures that the interface of the website looks good
 
 **CSS**
