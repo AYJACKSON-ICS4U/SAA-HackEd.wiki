@@ -6,9 +6,9 @@
 * Quiz yourself
 * track your progress (by indicating if you answered questions on the flashcards incorrectly or correctly)
 
-## The Goal of this app:	
+## Our Goals	
 
-### Learn Faster
+### Learn Faster 
 * We can create digital study materials to help students understand and memorize info faster
 
 ### Stress Less
@@ -17,13 +17,13 @@
 ### Maximize Free time
 * Digital study tools take less time than writing each flashcard on paper; making learning more efficient; allowing you to enjoy other activities
 
-### Metacognitive reflection
+### Metacognitive reflection 
 
 * In order to retain the content from your course material flashcards permit students to interact with information to make it easier to remember. When you flip the answer side of a flashcard; students tend to ask themselves “How did my answer compare the correct answer?”
 * This type of self reflection is metacognition
 * This aids to ingrain memory of the study material deeper into our brains 
 
-### Confidence-based repetition
+### Confidence-based repetition 
 * Our app separates the flashcards you answered right and wrong; this allows you to focus on the flashcards that were wrong.
 * The more times you review a concept, the stronger your memory will be. 
 * By studying the flashcards you answered incorrectly; this will essentially result in efficient learning
