@@ -1,4 +1,4 @@
-# Welcome to the SAA-HackEd wiki!
+# Welcome to the FlashTime wiki!
 
 ## Features
 * Personal Login feature for each student to make sure flashcards are kept safe
