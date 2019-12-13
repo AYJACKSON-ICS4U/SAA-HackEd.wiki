@@ -1,11 +1,13 @@
 ** What is front end development?**
 * Front end development deals with the design and interface of the app. 
-* The front-end is built using a combination of technologies such as Hypertext Markup Language (HTML), JavaScript and Cascading Style Sheets (CSS).
+* The part of the website that the users interact with, is called frontend. The visible aspects of the website are a part of its frontend. The menu on the site, the sliders and the header and footer is all controlled by a set of codes using Javascript, HTML and CSS. 
 * Front-end developers design and construct the user experience elements on the app including buttons, menus, pages, links, graphics and more.
 
 **HTML**
 * Hypertext Markup Language is the core of a website, providing the overall design and functionality.
 * The updated version includes more tools aimed at web application developers as well as adjustments made to improve interoperability.
+* The other important technologies that a frontend developer must be familiar with include Bootstrap _**(more stacks?).**_
+* These ensures that the interface of the website looks good
 
 **CSS**
 * Cascading style sheets give developers a flexible, precise way to create attractive, interactive website designs.
